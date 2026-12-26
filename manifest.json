@@ -1,0 +1,72 @@
+{
+  "version": "12.2",
+  "base_debian": "trixie",
+  "version_scheme": "X.Y",
+  "release_cadence": "weekly-thursday",
+  "supports_d12_to_d13": true,
+  "min_d12_migration_version": "12.0",
+  "legacy_d12_security": {
+    "1.3.5": {
+      "security_only": true,
+      "can_upgrade_d13": true,
+      "months": 1,
+      "eol_date": "2027-01-25",
+      "upgrade_target": "12.2"
+    },
+    "1.3.6": {
+      "security_only": true,
+      "can_upgrade_d13": true,
+      "months": 2,
+      "eol_date": "2027-02-25",
+      "upgrade_target": "12.2"
+    }
+  },
+  "release_notes": "FreshierOS 12.2 (Debian 13 Trixie) — D12->D13 geçiş, macOS xattr uyarı temizliği ve üçüncü taraf APT NO_PUBKEY çökme düzeltmesi.",
+  "preserve_user_data": true,
+  "apt_packages": [],
+  "deferred_apt_packages": [
+    "zstd",
+    "openssl",
+    "ca-certificates",
+    "systemd-timesyncd",
+    "p7zip-full",
+    "unrar",
+    "unzip",
+    "xcape",
+    "dxvk",
+    "icoutils",
+    "rsync",
+    "ffmpeg",
+    "espeak-ng",
+    "cups",
+    "printer-driver-cups-pdf",
+    "wireplumber",
+    "pulseaudio-utils",
+    "libspa-0.2-bluetooth",
+    "alsa-ucm-conf",
+    "wmctrl",
+    "xdotool",
+    "pciutils",
+    "picom",
+    "libxss1",
+    "mesa-va-drivers",
+    "flatpak",
+    "mesa-vulkan-drivers",
+    "vulkan-tools",
+    "mpv",
+    "poppler-utils",
+    "dunst",
+    "brightnessctl",
+    "redshift",
+    "lxpolkit"
+  ],
+  "files": [],
+  "encrypted_bundle": {
+    "path": "payload.fota",
+    "url": "https://raw.githubusercontent.com/Ypawe/freshier-ota/main/payload.fota",
+    "sha256": "17abe9b2132d17469d4c5c0c5253be97c089a8159b08853e7bd5548007b427e4",
+    "cipher": "aes-256-cbc-pbkdf2"
+  },
+  "signature": "DCJuwt53I02qzt5lKWLXCw5lWMqMoKfZ3pr0i1bofmcvOgLLSTK0MBIEm6JfLyGwVoJgjQT/hL0Uwm7K79xs5wxCOvOKkf1YVhZIGmJELsLeEXLLmJTsFzJEvM35VaOrZpKMHUYmzIJxJUbt6i59cx0qURZuDYK3lae0FFL+YI9QVG9pbgJTAxh6hcfihk4zivw3kfU7pGMggHRanTklP9FvZprIxfuCPnxBy3m9DZp4+JiTwx3LJwBXyUwSH5miAtTDEoHcBXtpl71Ov0/3BkC+ZrPpO+7RFwXEkGAJSuFgwNuOrhJ0v+1QzaFPiDsmKJM78jrOlFlC7bwrHnUKog==",
+  "signature_alg": "RSA-SHA256"
+}
